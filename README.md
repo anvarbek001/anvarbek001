@@ -63,21 +63,23 @@ Jizzaxlik **FullStack dasturchi**man. PHP ekotizimida (**Yii2**, **Laravel**) mu
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=anvarbek001&show_icons=true&theme=tokyonight&hide_border=true)
+<img src="./profile-summary-card-output/tokyonight/3-stats.svg" alt="GitHub Stats" height="170" />
+<img src="./profile-summary-card-output/tokyonight/2-most-commit-language.svg" alt="Top Languages" height="170" />
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=anvarbek001&layout=compact&theme=tokyonight&hide_border=true)
-
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=anvarbek001&theme=tokyonight&hide_border=true)
+<img src="./profile/streak.svg" alt="GitHub Streak" />
 
 </div>
 
 ---
 
-## 🏆 GitHub Mukofotlar
+## 📈 Faollik
 
 <div align="center">
 
-![Trophies](https://github-profile-trophy.vercel.app/?username=anvarbek001&theme=tokyonight&no-frame=true&row=1&column=6)
+<img src="./profile-summary-card-output/tokyonight/0-profile-details.svg" alt="Profile Details" width="100%" />
+
+<img src="./profile-summary-card-output/tokyonight/4-productive-time.svg" alt="Productive Time" height="170" />
+<img src="./profile-summary-card-output/tokyonight/1-repos-per-language.svg" alt="Repos per Language" height="170" />
 
 </div>
 
